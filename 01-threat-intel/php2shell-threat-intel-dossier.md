@@ -2666,11 +2666,11 @@ Siemens publishes.
 ### 69.1 Delft Threat Intelligence Lab — honeypots + network telescope
 New live source, `php2shell.delftintellab.com` (TU Delft; contributors Harm Griffioen, Zohar Cochavi, Murtuza
 Ali), publishing exploitation data since 20 Oct and refreshing every five minutes. First captured at **2026-11-02
-10:12 UTC**; refreshed **2026-11-27 15:40:05 UTC**:
+10:12 UTC**; refreshed **2026-11-29 16:44:34 UTC**:
 
-- **89,582 exploitation requests, 803 source IPs, 338 ASNs, 74 countries**, 21 Oct 08:37:17 to 27 Nov 15:40:05 UTC
+- **89,584 exploitation requests, 803 source IPs, 338 ASNs, 74 countries**, 21 Oct 08:37:17 to 29 Nov 16:44:34 UTC
   (2 Nov baseline: 83,038 requests, 787 IPs, 330 ASNs, 73 countries).
-- **183 source IPs sent code or a dropper.** Funnel: probe 68,292/687 IPs; code execution 10,633/155;
+- **183 source IPs sent code or a dropper.** Funnel: probe 68,294/687 IPs; code execution 10,633/155;
   overload 5,928/154; dropper 4,729/52 (2 Nov: probe 61,797/672, 10,597/154, 5,916/152, 4,728/51).
   Busiest hour **26 Oct 14:00 UTC, 8,179 requests**; 819 multipart boundaries; 2,727 sensor addresses hit.
   **Dropper count has not moved since 2 Nov**, while probe volume has grown by about 6,500 requests.
@@ -3053,14 +3053,14 @@ countries unchanged at **803 / 338 / 74**; probe **68,291 → 68,292 / 687**, wi
 show at most +1 request and no new code or dropper senders; the telemetry is in a steady low-yield state,
 and the intervals remain largely unmeasured.
 
-**Eighth telemetry gap (27–29 Nov), open past the 24 h cap.** After the tenth interval closed at
-**2026-11-27 15:40:05 UTC**, the window has not advanced again. At the **29 November 12:00 UTC** check it
-was **44 h 19 min 55 s** behind, so the 24 h cap has passed and this is published as an open gap. Totals
-are unchanged from the tenth interval: **89,582 / 803 source IPs / 338 ASNs / 74 countries**, code-or-dropper
-senders **183**, funnel probe **68,292 / 687**, code **10,633 / 155**, overload **5,928 / 154**, dropper
-**4,729 / 52**. The page's own "updated" timestamp keeps moving (it rendered 11:56 UTC), but that is render
-time, not the data window end; everything after **27 Nov 15:40:05** is unmeasured. The end time and
-increment will be recorded when the window advances, with one rebuild then.
+**Eighth telemetry gap (27–29 Nov), measured and closed.** The window stayed at **2026-11-27 15:40:05
+UTC** through the 29 November 12:00 check, when it was **44 h 19 min 55 s** behind and past the 24 h cap.
+It **resumed at 2026-11-29 16:44:34 UTC, a gap of 2 d 1 h 4 min 29 s (49 h 4 min 29 s)**, with the total
+moving **89,582 → 89,584 (+2)**; source IPs, ASNs and countries stayed at **803 / 338 / 74**, code-or-dropper
+senders at **183**, and the funnel moved probe **68,292 → 68,294 / 687** with code (10,633 / 155),
+overload (5,928 / 154) and dropper (**4,729 / 52**) all flat. Two requests in 49 hours is far below the
+normal rate, so the interval is largely unmeasured; the page's render timestamps moved throughout, but
+the data window did not.
 
 **watchtowr page shrank (25 Nov, 467,589 → 243,293 bytes).** The live page is still a complete HTML
 document and still contains the php2shell material, so this is a **site template/content revision, not a
