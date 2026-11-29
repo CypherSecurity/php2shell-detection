@@ -3053,6 +3053,15 @@ countries unchanged at **803 / 338 / 74**; probe **68,291 → 68,292 / 687**, wi
 show at most +1 request and no new code or dropper senders; the telemetry is in a steady low-yield state,
 and the intervals remain largely unmeasured.
 
+**Eighth telemetry gap (27–29 Nov), open past the 24 h cap.** After the tenth interval closed at
+**2026-11-27 15:40:05 UTC**, the window has not advanced again. At the **29 November 12:00 UTC** check it
+was **44 h 19 min 55 s** behind, so the 24 h cap has passed and this is published as an open gap. Totals
+are unchanged from the tenth interval: **89,582 / 803 source IPs / 338 ASNs / 74 countries**, code-or-dropper
+senders **183**, funnel probe **68,292 / 687**, code **10,633 / 155**, overload **5,928 / 154**, dropper
+**4,729 / 52**. The page's own "updated" timestamp keeps moving (it rendered 11:56 UTC), but that is render
+time, not the data window end; everything after **27 Nov 15:40:05** is unmeasured. The end time and
+increment will be recorded when the window advances, with one rebuild then.
+
 **watchtowr page shrank (25 Nov, 467,589 → 243,293 bytes).** The live page is still a complete HTML
 document and still contains the php2shell material, so this is a **site template/content revision, not a
 fetch truncation**; the monitor tracks size only for that source, so no semantic conclusion is drawn from

@@ -209,3 +209,10 @@ anonymisation layer. **AS presence is not attribution**; rented hosts are routin
   7 s); total **89,581 → 89,582 (+1)**; probe 68,291 → 68,292 / 687; source IPs / ASNs / countries flat at
   803 / 338 / 74; code, overload and dropper all flat. Three consecutive intervals with at most +1 and no
   new code or dropper senders: steady low-yield state.
+
+- **Eighth coverage gap, open past the 24 h cap (29 Nov 12:00):** the window has not advanced since
+  **2026-11-27 15:40:05 UTC**; it was **44 h 19 min 55 s** behind at 12:00 on 29 Nov, so the cap has
+  passed. Totals unchanged from the tenth interval (**89,582 / 803 / 338 / 183**; probe 68,292 / 687,
+  code 10,633 / 155, overload 5,928 / 154, dropper 4,729 / 52). Everything after 27 Nov 15:40:05 is
+  unmeasured; the page's render "updated" timestamp moves independently. End time and increment to be
+  recorded when the window advances.
