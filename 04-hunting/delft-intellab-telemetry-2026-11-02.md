@@ -210,6 +210,12 @@ anonymisation layer. **AS presence is not attribution**; rented hosts are routin
   803 / 338 / 74; code, overload and dropper all flat. Three consecutive intervals with at most +1 and no
   new code or dropper senders: steady low-yield state.
 
+
+- **Eleventh interval (29–30 Nov), new dropper sender:** window **2026-11-29 16:44:34 → 2026-11-30
+  18:20:42 UTC** (25 h 36 min 8 s); total **89,584 → 89,585 (+1)**; source IPs / ASNs / countries flat
+  at 803 / 338 / 74; probe flat at 68,294 / 687; code 10,633 / 155 and overload 5,928 / 154 flat;
+  **dropper 4,729 → 4,730 / 52 → 52**, i.e. one new dropper sender without extra probe volume. Second
+  dropper-sender increase in eight days.
 - **Eighth coverage gap, measured and closed (27–29 Nov):** window froze at **2026-11-27 15:40:05 UTC**;
   44 h 19 min 55 s behind at the 29 Nov 12:00 check (past the 24 h cap), it **resumed at 2026-11-29
   16:44:34 UTC, a gap of 2 d 1 h 4 min 29 s**. Total **89,582 → 89,584 (+2)**; source IPs / ASNs /
