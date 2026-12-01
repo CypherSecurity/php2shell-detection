@@ -3088,9 +3088,13 @@ document and still contains the php2shell material, so this is a **site template
 fetch truncation**; the monitor tracks size only for that source, so no semantic conclusion is drawn from
 the byte drop.
 
-**EPSS dropped sharply on 25 November (verified directly from the FIRST API).** Both scores had been at
-**0.99999** (the model ceiling); on 25 November they fell to **CVE-2026-109618 0.45083 (99.081st
-percentile)** and **CVE-2026-109619 0.20754 (98.073rd percentile)**. That is a large move for a
+**EPSS has oscillated sharply, and that is the story (verified directly from the FIRST API on each
+reading).** Both scores sat at **0.99999** (the model ceiling) for most of November; on **25 November** they
+fell to **CVE-2026-109618 0.45083 (99.081st percentile)** and **CVE-2026-109619 0.20754 (98.073rd
+percentile)**, and on **1 December** both returned to **0.99999** (percentiles 0.99999 and 1.000000)**. A
+forecast metric that moves between the ceiling and less than half in six days is not a stable trend
+signal; treat EPSS here as noisy, and prefer the KEV listing and the confirmed campaign when judging
+exposure. That is a large move for a
 forecast metric and should be read carefully: EPSS estimates the probability of exploitation activity in
 the next 30 days from observed features, and it can fall as the disclosure ages and as no new
 exploitation signal enters its inputs. It does **not** mean the risk has halved, and it does not undo the
