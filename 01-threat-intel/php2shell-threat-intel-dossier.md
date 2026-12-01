@@ -3071,6 +3071,18 @@ dropper-sender increase in eight days and the more interesting part of an otherw
 sender arrived without new scanning from the same set, suggesting a returning or differently-shaped actor
 rather than a volume change.
 
+**Telemetry source retired (1 December): the report subdomain now redirects to the lab homepage.** Between
+the **07:00** and **12:00 UTC** checks on 1 December, `https://php2shell.delftintellab.com/` began returning
+**HTTP 302 to `https://delftintellab.com/`**; every path tried on the subdomain redirects there, the main
+domain has no `/php2shell` page (404), the sitemap contains no php2shell entry, and the Wayback Machine's
+latest capture is from 19 November. The last successfully measured data window is therefore
+**2026-11-30 18:20:42 UTC**: **89,585 requests / 803 source IPs / 337 ASNs / 74 countries**, code-or-dropper
+senders **183**, probe **68,294 / 687**, code **10,633 / 155**, overload **5,928 / 154**, dropper
+**4,730 / 52**. This is **loss of the source, not a data gap**: continued monitoring of this series is not
+possible until the lab republishes or moves it. The monitor now detects the redirect and raises a loud
+`REPORT_GONE` alert rather than a quiet parse failure. All earlier interval and gap records stand as
+history; no new numbers should be expected from this source.
+
 **watchtowr page shrank (25 Nov, 467,589 → 243,293 bytes).** The live page is still a complete HTML
 document and still contains the php2shell material, so this is a **site template/content revision, not a
 fetch truncation**; the monitor tracks size only for that source, so no semantic conclusion is drawn from

@@ -211,6 +211,12 @@ anonymisation layer. **AS presence is not attribution**; rented hosts are routin
   new code or dropper senders: steady low-yield state.
 
 
+
+- **SOURCE RETIRED, 1 December:** `php2shell.delftintellab.com` now 302-redirects to the lab homepage;
+  all subdomain paths redirect, the main domain has no php2shell page, the sitemap lists none, and
+  Wayback's latest capture is 19 Nov. Last measured window **2026-11-30 18:20:42 UTC** (89,585 / 803 /
+  337 / 74; dropper 4,730 / 52). This is loss of the source, not a gap; no further updates are expected
+  from this series unless the lab republishes it.
 - **Eleventh interval (29–30 Nov), new dropper sender:** window **2026-11-29 16:44:34 → 2026-11-30
   18:20:42 UTC** (25 h 36 min 8 s); total **89,584 → 89,585 (+1)**; source IPs / ASNs / countries flat
   at 803 / 338 / 74; probe flat at 68,294 / 687; code 10,633 / 155 and overload 5,928 / 154 flat;
