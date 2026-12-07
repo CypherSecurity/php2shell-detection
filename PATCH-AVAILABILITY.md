@@ -505,8 +505,10 @@ government CERT:
   (`Vulnerable` / `Fix` / `Not vuln` / …), and links to the vendor's own advisory
 - TLP:CLEAR — safe to redistribute
 
-**Current inventory (19 Nov):** **976 products tracked, 211 vulnerable, 218 fixed** (status "18
-November 2026 15:41 CET"), after **PR #85 merged 19 November 21:15 UTC**. PR #85 reviewed 304
+**Current inventory (1 Dec, merged 7 Dec):** **980 products tracked, 211 vulnerable, 222 fixed** (status
+"1 December 2026 08:42 CET"), after **PR #86 merged 7 December 07:29 UTC**. The four additions are fixed
+hosted services: **EspoCRM official Docker images (10.0.10 / 9.3.10)**, **EspoCRM SaaS**, **WoltLab Cloud**
+and **XenForo Cloud** (PHP 8.3.36). Previous state: **976 / 211 / 218** (18 Nov, PR #85). PR #85 reviewed 304
 Investigation/Vulnerable entries and added **five vendor-confirmed fixed scopes**: **RHEL 9 php:8.4
 module** (php-8.4.27-1.module+el9.9.0+25112+f4f032cf, **RHSA-2026:97880**); **Trend Micro Apex Central
 2019 English Windows** (Critical Patch 7351, PHP 8.2.35); **Trend Micro Apex One 2019 on-prem English

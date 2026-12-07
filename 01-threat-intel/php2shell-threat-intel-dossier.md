@@ -2806,7 +2806,13 @@ PHP release). This is vendor-published status, not our testing.
 
 
 
-**Update, 19 November 2026 (PR #85, merged 21:15 UTC):** the inventory moved to **976 tracked / 218
+**Update, 1 December 2026 (PR #86, merged 7 December 07:29 UTC):** the inventory moved to **980 tracked /
+222 fixed / 211 vulnerable** (status 1 December 2026 08:42 CET). The four additions are all fixed hosted
+services: **EspoCRM official Docker images (10.0.10 and 9.3.10)**, **EspoCRM SaaS**, **WoltLab Cloud** and
+**XenForo Cloud** (PHP 8.3.36 rollout); the Red Hat RHEL 9 php:8.4 entry was re-timestamped to 19 November.
+Vulnerable count unchanged.
+
+**Earlier, 19 November 2026 (PR #85, merged 21:15 UTC):** the inventory moved to **976 tracked / 218
 fixed / 211 vulnerable** (status 18 November 2026 15:41 CET), method note "inventory-updates". PR #85
 reviewed 304 entries that were Investigation or Vulnerable and added **five vendor-confirmed fixed
 scopes**:
