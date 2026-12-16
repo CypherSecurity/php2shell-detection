@@ -443,6 +443,18 @@ fixes above may land: prepare to upgrade promptly, then read the release notes t
 are fixed. Do not roll back to a vulnerable build to avoid the pending changes, and do not assume
 CVE-2026-109618/109619 guidance changes before the notes say so.
 
+## 11b. Scheduled PHP security release, 17 December 2026 (announced 16 December, verified)
+
+PHP announced on **16 December 2026** security releases for **Thursday, 17 December 2026, between 14:00 and
+14:30 UTC** (regular four-week cycle, all supported PHP versions). **Highest severity: CRITICAL**, with the
+qualifier that the CRITICAL issues require **non-default configuration or uncommon setups**. No CVE
+identifiers or fixed versions are published in advance; details come with the releases.
+
+Until the releases publish, the current patched builds remain **8.5.13 / 8.4.28 / 8.3.37 / 8.2.36** (19 Nov)
+and **8.6.0** GA. This announcement is **not** a sign that CVE-2026-109618/109619 have been re-opened; it is a
+new cycle, and the 17 December changelogs should be checked for new CVEs, for anything affecting the two
+php2shell issues, and for #24481 or #24674.
+
 ## 12. PHP security releases of 19 November 2026 (update)
 
 **Released 2026-11-19:** PHP **8.5.13, 8.4.28, 8.3.37 and 8.2.36** (security releases) and PHP **8.6.0**
