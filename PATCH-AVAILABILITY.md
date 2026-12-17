@@ -455,6 +455,18 @@ and **8.6.0** GA. This announcement is **not** a sign that CVE-2026-109618/10961
 new cycle, and the 17 December changelogs should be checked for new CVEs, for anything affecting the two
 php2shell issues, and for #24481 or #24674.
 
+## 13. PHP security releases of 17 December 2026
+
+Released **2026-12-17**: **PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1** (security releases), fixing **14
+CVEs** in the same set across all five branches: CVE-2026-151113, CVE-2026-150630, CVE-2024-8928,
+CVE-2026-150387, CVE-2026-151070, CVE-2026-151083, CVE-2026-151112, CVE-2026-150728, CVE-2026-151055,
+CVE-2026-151056, CVE-2026-128988, CVE-2026-150185, CVE-2026-150690 and CVE-2026-150691 (Apache module
+memory issues, FPM status XSS, MySQLnd SQL injection and over-reads, PDO Firebird, session path leak, SOAP
+crashes, shell escaping command injection, OPcache/JIT memory corruption).
+
+The changelogs contain **no reference to CVE-2026-109618/109619, #24481 or #24674**; the 19 November fixes
+(CVE-2026-115560, CVE-2026-129538) remain in place. **Upgrade to 8.2.37 / 8.3.38 / 8.4.29 / 8.5.14 / 8.6.1.**
+
 ## 12. PHP security releases of 19 November 2026 (update)
 
 **Released 2026-11-19:** PHP **8.5.13, 8.4.28, 8.3.37 and 8.2.36** (security releases) and PHP **8.6.0**

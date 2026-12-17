@@ -2910,6 +2910,26 @@ issues (#24481, #24674, #24488, CVE-2026-115560) are included until the release 
 read. Nothing in the announcement re-opens CVE-2026-109618/109619 or changes the current patch guidance
 before the release. **Released 19 November at 14:00 UTC; see §71.2.**
 
+### 71.4 PHP security releases of 17 December 2026 (verified from php.net and the changelogs)
+
+Released **2026-12-17**: **PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1** (all "security releases"). PHP had
+announced the day before that the highest severity was CRITICAL and that the CRITICAL issues require
+non-default configuration or uncommon setups. The 17 December changelogs fix **14 CVEs** across all five
+branches: **CVE-2026-151113** (Apache module use-after-free during internal redirects),
+**CVE-2026-150630** (Apache module memory corruption after an included script is aborted), **CVE-2024-8928**
+(temp files left by aborted requests can fill the disk), **CVE-2026-150387** (PHP-FPM sample status page
+XSS), **CVE-2026-151070** (MySQLnd gb18030 escaping bypass → SQL injection), **CVE-2026-151083** (MySQLnd
+over-reads), **CVE-2026-151112** (PDO Firebird BLOB uninitialised memory), **CVE-2026-150728** (session
+files handler leaks path existence), **CVE-2026-151055** and **CVE-2026-151056** (SOAP WSDL crash issues),
+**CVE-2026-128988** (shell escaping bypass with legacy charsets → command injection), **CVE-2026-150185**
+(stale multibyte state hang on ZTS), **CVE-2026-150690** (OPcache shared cache type confusion) and
+**CVE-2026-150691** (JIT memory corruption after a process terminates during compilation).
+
+**php2shell status:** the 17 December changelogs contain **no reference to CVE-2026-109618 or
+CVE-2026-109619**, **no reference to #24481 or #24674**, and no change to those issues. The fixes from
+19 November (CVE-2026-115560 and CVE-2026-129538) remain in place and are carried forward. **Upgrade to
+8.2.37 / 8.3.38 / 8.4.29 / 8.5.14 / 8.6.1**; #24481 and #24674 remain open/unconfirmed.
+
 ### 71.3 Upcoming PHP security release, 17 December 2026 (announced 16 December, verified)
 
 PHP announced on **16 December 2026** that security releases are scheduled for **Thursday, 17 December
